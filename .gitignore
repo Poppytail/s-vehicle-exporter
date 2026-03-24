@@ -1,0 +1,38 @@
+# Windows and OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor folders
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs and temp files
+*.log
+logs/
+*.tmp
+*.bak
+
+# Local env and secret files
+.env
+.env.*
+*.secret
+secrets.json
+
+# Build output
+node_modules/
+dist/
+build/
+.cache/
+.tmp/
+
+# Local database or export files
+*.sql
+*.sqlite
+*.db
+
+# Archives
+*.zip
+*.7z
+*.rar
